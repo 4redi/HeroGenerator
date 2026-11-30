@@ -1,0 +1,282 @@
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 70px;
+  padding: 0 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #e8e8ee;
+}
+
+.navbar h2 {
+  font-size: 22px;
+}
+
+.navbar h2 span {
+  color: #261677;
+}
+
+.navbar button,
+.copy-btn {
+  background: #170c50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.workspace {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 70px);
+}
+
+.editor {
+  background: white;
+  padding: 25px 25px 25px 15px;
+  border-top: 1px solid #e8e8ee;
+}
+
+.control-section {
+  margin-bottom: 24px;
+}
+
+.control-section h4 {
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.control-section label {
+  display: block;
+  margin: 13px 0 7px;
+  font-size: 13px;
+  color: #555;
+}
+
+.control-section input:not([type="range"]):not([type="color"]),
+.control-section textarea,
+.control-section select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dedee5;
+  border-radius: 7px;
+  background: white;
+  font: inherit;
+}
+
+.control-section textarea {
+  resize: vertical;
+  min-height: 75px;
+}
+
+.control-section input[type="range"] {
+  width: 100%;
+  accent-color: #201751;
+}
+
+.color-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.color-control input {
+  width: 42px;
+  height: 32px;
+  border: none;
+  cursor: pointer;
+}
+
+.editor-divider {
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.image-grid img {
+  width: 100%;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 7px;
+  cursor: pointer;
+  border: 3px solid transparent;
+}
+
+.image-grid img.selected {
+  border-color: #230e8c;
+}
+
+.secondary-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border: 1px solid #181041;
+  color: #1b153b;
+  background: white;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.preview-area {
+  padding: 35px;
+  background: #f6f6fa;
+}
+
+.preview-heading {
+  max-width: 1200px;
+  margin: 0 auto 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero-preview {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  background-size:cover;
+  background-position: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 700px);
+}
+
+.hero-content h1 {
+  margin: 0 0 18px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: #0008;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 10;
+}
+
+.code-modal {
+  background: white;
+  width: min(750px, 100%);
+  border-radius: 14px;
+  padding: 25px;
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.code-header p {
+  color: #888;
+  font-size: 13px;
+}
+
+.icon-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.code-tabs {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.code-tabs button {
+  padding: 9px 17px;
+  background: #f1f0f6;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.code-tabs button.active {
+  background: #192664;
+  color: white;
+}
+
+.code-output {
+  height: 300px;
+  overflow: auto;
+  background: #171725;
+  color: #e7e5ff;
+  padding: 20px;
+  border-radius: 8px;
+  font-size: 13px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.copy-btn {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.footer {
+  padding: 18px 35px;
+  text-align: center;
+  color: #777;
+  background: white;
+  border-top: 1px solid #e8e8ee;
+  font-size: 14px;
+}
+
+.footer span {
+  color: #261965;
+  font-weight: 700;
+}
+
+@media (max-width: 850px) {
+  .editor {
+    padding: 25px 20px;
+  }
+
+  .preview-area {
+    padding: 20px;
+  }
+
+  .hero-preview {
+    min-height: 350px;
+  }
+}
